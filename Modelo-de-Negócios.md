@@ -2,11 +2,11 @@
 
 O mercado de vendas no Brasil tem crescido em ritmo acelerado, portanto precisamos oferecer diferenciais ao clientes. Sendo estes diferenciais:
 
-1)Atendimento ao cliente (presencial e virtual).
+1) Atendimento ao cliente (presencial e virtual).
 
-2)Programa de troca de pontos, onde o cliente troca o fato dele ser consumidor de outra empresa por crédito na loja.
+2) Programa de troca de pontos, onde o cliente troca o fato dele ser consumidor de outra empresa por crédito na loja.
 
-3)Programa de recompensas para os clientes, onde o cliente é recompensado por ter comprado com frequência na loja.
+3) Programa de recompensas para os clientes, onde o cliente é recompensado por ter comprado com frequência na loja.
 
 Através dessas vantagens, procuramos manter uma boa relação empresa-consumidor.
 
@@ -14,11 +14,11 @@ Através dessas vantagens, procuramos manter uma boa relação empresa-consumido
 
 1-Cliente
 
-    Criar/alterar cadastro
-    Procurar produtos
-    Comprar produtos
-    Solicitar suporte ao cliente
-    Selecionar os metódos de pagamento vigentes
+    * Criar/alterar cadastro
+*     Procurar produtos
+*     Comprar produtos
+*     Solicitar suporte ao cliente
+*     Selecionar os metódos de pagamento vigentes
 
 2-Sistema
 
