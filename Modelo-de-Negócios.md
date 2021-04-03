@@ -31,6 +31,7 @@ Através dessas vantagens, procuramos manter uma boa relação empresa-consumido
 * Verificar o estoque
 
 **Compra**
+https://user-images.githubusercontent.com/76224874/113492562-93cf7880-94ae-11eb-9375-5ea76fe4823c.png
 
 **Cadastro**
 
