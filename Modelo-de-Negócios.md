@@ -22,13 +22,13 @@ Através dessas vantagens, procuramos manter uma boa relação empresa-consumido
 
 2- Sistema
 
-    Avaliar pagamento
-    Aprovar pagamento
+* Avaliar pagamento
+* Aprovar pagamento
 
 3- Vendedor
 
-    Criar cadastro/alterar cadastro existente
-    Verificar o estoque
+* Criar cadastro/alterar cadastro existente
+* Verificar o estoque
 
 **Compra**
 
